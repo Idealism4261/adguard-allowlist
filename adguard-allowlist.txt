@@ -5,6 +5,8 @@
 @@||account.apple.com^
 @@||addon-review.nuviobaymax.workers.dev^
 @@||adobecorp.data.adobedc.net^
+@@||aiostreamsfortheweebs.midnightignite.me^
+@@||aiostreams.viren070.me^
 @@||amazon.com^
 @@||amazon.in^
 @@||amcdn.msftauth.net^
