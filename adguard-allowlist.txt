@@ -19,6 +19,7 @@
 @@||app.glitchtip.com^
 @@||appleid.cdn-apple.com^
 @@||audio-ssl.itunes.apple.com^
+@@||bingecat.com^
 @@||bootstrapper.stremaddon.net^
 @@||buy.itunes.apple.com^
 @@||challenges.cloudflare.com^
